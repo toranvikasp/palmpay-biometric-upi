@@ -2,8 +2,7 @@
 
 Pay by showing your palm to a camera instead of entering a UPI PIN. PalmPay is a computer-vision prototype that identifies a person by the **shape of their hand**, verifies them against their enrolled template, and completes a UPI-style payment, with a PIN fallback and basic fraud flags.
 
-> Team project by **Ritvikesh** ([@Ritvikesh253](https://github.com/Ritvikesh253)) and **Vikas Polisetty** ([@toranvikasp](https://github.com/toranvikasp)).
-> Forked from the original repository: [Ritvikesh253/PalmPay](https://github.com/Ritvikesh253/PalmPay)
+> Built by **Vikas Polisetty** ([@toranvikasp](https://github.com/toranvikasp)) as a team project with **Ritvikesh** ([@Ritvikesh253](https://github.com/Ritvikesh253)).
 
 ---
 
@@ -62,8 +61,8 @@ Python · OpenCV · MediaPipe · NumPy · Streamlit · MySQL
 ### Install
 
 ```bash
-git clone https://github.com/toranvikasp/PalmPay.git
-cd PalmPay/palmpayupi_engine
+git clone https://github.com/toranvikasp/palmpay-biometric-upi.git
+cd palmpay-biometric-upi/palmpayupi_engine
 python -m venv .venv
 # Windows: .venv\Scripts\activate     Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
